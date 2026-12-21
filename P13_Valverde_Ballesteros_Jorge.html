@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jornada de Puertas Abiertas — IES Enrique Tierno Galván</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            carbon: '#090d16',
+            panel: '#0f172a',
+            navy: '#102342',
+            electric: '#38bdf8',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .grid-bg {
+      background-image:
+        radial-gradient(circle at 20% 0%, rgba(56, 189, 248, 0.14), transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(29, 78, 216, 0.16), transparent 42%),
+        linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(30, 58, 138, 0.35));
+      border-color: rgba(56, 189, 248, 0.65);
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body class="grid-bg min-h-screen antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <!-- Barra superior de navegación anclada -->
+  <header class="sticky top-0 z-40 border-b border-sky-500/15 bg-slate-950/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+      <a href="#resumen" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-sky-400 shadow-[0_0_12px_#38bdf8]"></span>
+        <span>IES Enrique Tierno Galván</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-1 sm:gap-2 text-xs sm:text-sm">
+        <a href="#resumen" class="rounded-lg px-3 py-1.5 text-slate-300 transition hover:bg-sky-500/10 hover:text-sky-300">Resumen</a>
+        <a href="#comparativa" class="rounded-lg px-3 py-1.5 text-slate-300 transition hover:bg-sky-500/10 hover:text-sky-300">Comparativa de Prompts</a>
+        <a href="#guiones" class="rounded-lg px-3 py-1.5 text-slate-300 transition hover:bg-sky-500/10 hover:text-sky-300">Guiones Técnicos</a>
+        <a href="#parametros" class="rounded-lg px-3 py-1.5 text-slate-300 transition hover:bg-sky-500/10 hover:text-sky-300">Parámetros</a>
+        <a href="#rubrica" class="rounded-lg px-3 py-1.5 text-slate-300 transition hover:bg-sky-500/10 hover:text-sky-300">Rúbrica</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl space-y-16 px-4 py-10 sm:px-6 sm:py-14">
+    <!-- 1. Hero / Encabezado -->
+    <section id="resumen" class="space-y-8">
+      <div class="rounded-2xl border border-sky-500/20 bg-slate-900/70 p-6 sm:p-10 shadow-2xl shadow-sky-950/30">
+        <div class="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/10 px-3.5 py-1 text-xs font-medium text-sky-300">
+          <span>Documento P13 · Valverde Ballesteros, Jorge</span>
+        </div>
+        <h1 class="mt-5 text-3xl font-bold tracking-tight text-white sm:text-5xl">
+          Jornada de Puertas Abiertas — <span class="text-sky-400">IES Enrique Tierno Galván</span>
+        </h1>
+        <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          Análisis comparativo de ingeniería de prompts y guiones audiovisuales generados con <strong class="text-white">DeepSeek AI</strong> y <strong class="text-white">Gemini</strong> para promocionar la jornada de puertas abiertas de educación secundaria.
+        </p>
+
+        <!-- Tarjetas de datos clave -->
+        <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+            <p class="text-xs font-medium uppercase tracking-wider text-sky-400">Fechas</p>
+            <p class="mt-1.5 text-base font-semibold text-white">4 al 10 de abril</p>
+            <p class="mt-0.5 text-xs text-slate-400">Jornada de puertas abiertas</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+            <p class="text-xs font-medium uppercase tracking-wider text-sky-400">Horario</p>
+            <p class="mt-1.5 text-base font-semibold text-white">14:00–17:00</p>
+            <p class="mt-0.5 text-xs text-slate-400">Franja de tarde continua</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+            <p class="text-xs font-medium uppercase tracking-wider text-sky-400">Aforo máx.</p>
+            <p class="mt-1.5 text-base font-semibold text-white">50 personas/hora</p>
+            <p class="mt-0.5 text-xs text-slate-400">Reserva con antelación</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+            <p class="text-xs font-medium uppercase tracking-wider text-sky-400">Grabación</p>
+            <p class="mt-1.5 text-base font-semibold text-white">2 alumnos con móvil</p>
+            <p class="mt-0.5 text-xs text-slate-400">Alternando cámara y voz</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/80 p-4 sm:col-span-2 lg:col-span-1">
+            <p class="text-xs font-medium uppercase tracking-wider text-sky-400">Audio</p>
+            <p class="mt-1.5 text-base font-semibold text-white">Sin copyright</p>
+            <p class="mt-0.5 text-xs text-slate-400">Voz, ambiente o CC0</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Evolución y Comparativa de Prompts (Pestañas interactivas) -->
+    <section id="comparativa" class="space-y-6">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Evolución iterativa</p>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Comparativa de Prompts</h2>
+        </div>
+        <p class="text-sm text-slate-400">Selecciona una iteración para revisar su enfoque, estructura y restricciones.</p>
+      </div>
+
+      <div role="tablist" aria-label="Iteraciones de prompts" class="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <button role="tab" id="tab-debil" aria-selected="true" data-target="panel-debil" class="tab-btn rounded-xl border border-slate-800 bg-slate-900/70 px-4 py-3 text-left transition hover:border-sky-500/40">
+          <span class="block text-xs font-semibold text-sky-400">1. Prompt débil</span>
+          <span class="mt-0.5 block text-sm font-medium text-white">DeepSeek AI</span>
+        </button>
+        <button role="tab" id="tab-estructurado" aria-selected="false" data-target="panel-estructurado" class="tab-btn rounded-xl border border-slate-800 bg-slate-900/70 px-4 py-3 text-left text-slate-300 transition hover:border-sky-500/40">
+          <span class="block text-xs font-semibold text-sky-400">2. Prompt estructurado</span>
+          <span class="mt-0.5 block text-sm font-medium text-white">DeepSeek AI</span>
+        </button>
+        <button role="tab" id="tab-meta-ds" aria-selected="false" data-target="panel-meta-ds" class="tab-btn rounded-xl border border-slate-800 bg-slate-900/70 px-4 py-3 text-left text-slate-300 transition hover:border-sky-500/40">
+          <span class="block text-xs font-semibold text-sky-400">3. Meta-prompt</span>
+          <span class="mt-0.5 block text-sm font-medium text-white">DeepSeek AI</span>
+        </button>
+        <button role="tab" id="tab-meta-gem" aria-selected="false" data-target="panel-meta-gem" class="tab-btn rounded-xl border border-slate-800 bg-slate-900/70 px-4 py-3 text-left text-slate-300 transition hover:border-sky-500/40">
+          <span class="block text-xs font-semibold text-sky-400">4. Meta-prompt</span>
+          <span class="mt-0.5 block text-sm font-medium text-white">Gemini</span>
+        </button>
+      </div>
+
+      <!-- Panel 1: Prompt débil DeepSeek -->
+      <div id="panel-debil" role="tabpanel" class="tab-panel rounded-2xl border border-sky-500/20 bg-slate-900/75 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+          <div>
+            <h3 class="text-xl font-semibold text-white">Prompt débil — DeepSeek AI</h3>
+            <p class="text-sm text-slate-400">Petición abierta sin restricciones de aforo, formato móvil ni derechos de audio.</p>
+          </div>
+          <span class="rounded-md bg-blue-950/90 border border-sky-500/30 px-3 py-1 text-xs font-semibold text-sky-300">Puntuación: 7/20</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">Opción 1: Enfoque Dinámico y Moderno (30–45 s)</h4>
+            <p class="text-xs text-slate-400">Estilo Reels/TikTok · Público: jóvenes · Beat moderno y cortes rápidos.</p>
+            <p class="text-sm text-slate-300">Incluye 6 escenas (entrada rápida, laboratorio, cancha, taller/idiomas, cartel de puertas abiertas y cierre con enlace en bio).</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">Opción 2: Enfoque Emocional y Familiar (60 s)</h4>
+            <p class="text-xs text-slate-400">Tono cálido y pausado · Público: familias · Piano suave.</p>
+            <p class="text-sm text-slate-300">Recorre cuadernos, aulas luminosas, atención personalizada, biblioteca/arte/patio y cierre con inscripción gratuita.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Prompt estructurado DeepSeek -->
+      <div id="panel-estructurado" role="tabpanel" class="tab-panel hidden rounded-2xl border border-sky-500/20 bg-slate-900/75 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+          <div>
+            <h3 class="text-xl font-semibold text-white">Prompt estructurado — DeepSeek AI</h3>
+            <p class="text-sm text-slate-400">Rol de director, datos cerrados del centro, aforo 50 personas/hora y entrega en PDF.</p>
+          </div>
+          <span class="rounded-md bg-blue-950/90 border border-sky-500/30 px-3 py-1 text-xs font-semibold text-sky-300">Puntuación: 17/20</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <h4 class="text-sm font-semibold text-sky-300">Formato y equipo</h4>
+            <p class="mt-1.5 text-sm text-slate-300">Vídeo horizontal 16:9 a 1080p, máx. 60 s. Alumno A graba; Alumno B controla audio, tiempo y claqueta.</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <h4 class="text-sm font-semibold text-sky-300">Rótulo final obligatorio</h4>
+            <p class="mt-1.5 text-sm text-slate-300">Centro, fechas (4–10 abril, 14:00–17:00), aforo máx. 50/h y datos del instituto de procedencia.</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <h4 class="text-sm font-semibold text-sky-300">Checklist previo</h4>
+            <p class="mt-1.5 text-sm text-slate-300">Duración ≤60 s, sin música con copyright, audio claro, datos de procedencia y exportación PDF.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Meta-prompt DeepSeek -->
+      <div id="panel-meta-ds" role="tabpanel" class="tab-panel hidden rounded-2xl border border-sky-500/20 bg-slate-900/75 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+          <div>
+            <h3 class="text-xl font-semibold text-white">Meta-prompt — DeepSeek AI</h3>
+            <p class="text-sm text-slate-400">Parametrización exhaustiva con 12 preguntas, consentimiento legal y 8 salidas obligatorias.</p>
+          </div>
+          <span class="rounded-md bg-sky-500/20 border border-sky-400/50 px-3 py-1 text-xs font-semibold text-sky-200">Puntuación: 20/20</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">12 preguntas y parámetros consolidados</h4>
+            <p class="text-sm text-slate-300">Define centro público, Educación Secundaria, subtítulos en español, testimonios voluntarios, URL/CTA y ausencia de música comercial (solo ambiente o CC0).</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">Estructura de 7 bloques (0–60 s) y legalidad</h4>
+            <p class="text-sm text-slate-300">Gancho (0–4s), Presentación (4–12s), Espacios (12–22s), Testimonios (22–32s), Orientación (32–42s), CTA (42–50s) y Cierre (50–60s). Máx. 150 palabras, lenguaje inclusivo y consentimientos firmados.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Meta-prompt Gemini -->
+      <div id="panel-meta-gem" role="tabpanel" class="tab-panel hidden rounded-2xl border border-sky-500/20 bg-slate-900/75 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+          <div>
+            <h3 class="text-xl font-semibold text-white">Meta-prompt — Gemini</h3>
+            <p class="text-sm text-slate-400">Preguntas rápidas, prompt reutilizable, escaleta de 5 bloques y guía técnica móvil.</p>
+          </div>
+          <span class="rounded-md bg-blue-950/90 border border-sky-500/30 px-3 py-1 text-xs font-semibold text-sky-300">Puntuación: 18/20</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">Enfoque y pilares destacados</h4>
+            <p class="text-sm text-slate-300">Equilibrio entre familias y alumnado con tono informativo y estructurado: instalaciones, tecnología/robótica/FP y resultados en Bachillerato.</p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-2">
+            <h4 class="text-sm font-semibold text-sky-300">Guía técnica (16:9 / 9:16, audio y luz)</h4>
+            <p class="text-sm text-slate-300">Grabar en 16:9 dejando zona segura central para recorte 9:16, audio CC0 al 10–15% o ambiente real, luz frontal y codos apoyados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Guiones Técnicos (Tablas y Escaletas) -->
+    <section id="guiones" class="space-y-6">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Planificación audiovisual</p>
+        <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Guiones Técnicos</h2>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <!-- Guion Estructurado DeepSeek (60s) -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-lg font-semibold text-white">Guion Técnico · DeepSeek (60 s)</h3>
+            <span class="rounded bg-slate-800 px-2.5 py-1 text-xs text-sky-300">16:9 · 1080p</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead>
+                <tr class="border-b border-slate-800 text-sky-300">
+                  <th class="py-2 pr-3">Tiempo</th>
+                  <th class="py-2 pr-3">Acción / Plano</th>
+                  <th class="py-2">Rótulo</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/70 text-slate-300">
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">0–5 s</td>
+                  <td class="py-2.5 pr-3">Plano medio del director; presentación inicial.</td>
+                  <td class="py-2.5">IES Enrique Tierno Galván</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">5–15 s</td>
+                  <td class="py-2.5 pr-3">Director a cámara sobre aulas, equipo y proyectos.</td>
+                  <td class="py-2.5">4–10 abril · 14:00–17:00</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">15–25 s</td>
+                  <td class="py-2.5 pr-3">Indicación del aforo y reserva anticipada.</td>
+                  <td class="py-2.5">Aforo máx. 50 personas/hora</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">25–40 s</td>
+                  <td class="py-2.5 pr-3">Recurso de pasillo/aula con el mismo móvil.</td>
+                  <td class="py-2.5">Conoce el centro</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">40–50 s</td>
+                  <td class="py-2.5 pr-3">Invitación a resolver dudas en el centro.</td>
+                  <td class="py-2.5">Te esperamos</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">50–60 s</td>
+                  <td class="py-2.5 pr-3">Sonrisa y rótulo final fijo con datos de procedencia.</td>
+                  <td class="py-2.5">Reserva: datos del centro</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Escaleta Gemini (5 bloques, 60s) -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-lg font-semibold text-white">Escaleta · Gemini (5 bloques · 60 s)</h3>
+            <span class="rounded bg-slate-800 px-2.5 py-1 text-xs text-sky-300">~140 palabras</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead>
+                <tr class="border-b border-slate-800 text-sky-300">
+                  <th class="py-2 pr-3">Tramo</th>
+                  <th class="py-2 pr-3">Bloque</th>
+                  <th class="py-2">Ejecución móvil</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/70 text-slate-300">
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">00–06 s</td>
+                  <td class="py-2.5 pr-3">Gancho y bienvenida</td>
+                  <td class="py-2.5">Alumno A en entrada principal; zona segura central.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">06–20 s</td>
+                  <td class="py-2.5 pr-3">Instalaciones</td>
+                  <td class="py-2.5">Voz en off de Alumno B sobre aulas, lab y patio.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">20–35 s</td>
+                  <td class="py-2.5 pr-3">Tecnología, robótica y FP</td>
+                  <td class="py-2.5">Alumno A en taller + detalle de 3 s y sonido real.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">35–48 s</td>
+                  <td class="py-2.5 pr-3">Resultados y Bachillerato</td>
+                  <td class="py-2.5">Alumno B en biblioteca/aula + recurso de cuadernos.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-medium text-white whitespace-nowrap">48–60 s</td>
+                  <td class="py-2.5 pr-3">Cierre y CTA</td>
+                  <td class="py-2.5">Ambos alumnos juntos; remate con timbre escolar.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Parámetros Consolidados y Restricciones -->
+    <section id="parametros" class="space-y-6">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Especificaciones del proyecto</p>
+        <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Parámetros y Restricciones</h2>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-semibold text-white mb-4">Parámetros consolidados (Meta-prompt DeepSeek)</h3>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="rounded-lg border border-slate-800/80 bg-slate-950/60 p-3">
+              <dt class="text-xs text-sky-400">Centro y tipo</dt>
+              <dd class="mt-0.5 font-medium text-white">IES Enrique Tierno Galván (Público)</dd>
+            </div>
+            <div class="rounded-lg border border-slate-800/80 bg-slate-950/60 p-3">
+              <dt class="text-xs text-sky-400">Estudios destacados</dt>
+              <dd class="mt-0.5 font-medium text-white">Educación Secundaria</dd>
+            </div>
+            <div class="rounded-lg border border-slate-800/80 bg-slate-950/60 p-3">
+              <dt class="text-xs text-sky-400">Público objetivo</dt>
+              <dd class="mt-0.5 font-medium text-white">Familias y alumnado (sin límite de edad)</dd>
+            </div>
+            <div class="rounded-lg border border-slate-800/80 bg-slate-950/60 p-3">
+              <dt class="text-xs text-sky-400">Subtítulos y consentimiento</dt>
+              <dd class="mt-0.5 font-medium text-white">Español · Firmado y aceptado</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-semibold text-white mb-4">Restricciones y guía técnica móvil</h3>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"></span>
+              <span><strong>Encuadre adaptable:</strong> Grabar en 16:9 (1080p/4K) centrando sujetos para exportar sin cortes a 9:16.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"></span>
+              <span><strong>Audio limpio:</strong> Sin música comercial; usar voz, ambiente o pistas CC0 al 10–15%.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"></span>
+              <span><strong>Luz y estabilidad:</strong> Ventana/sol detrás de quien graba; evitar contraluz y zoom digital.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"></span>
+              <span><strong>Normativa:</strong> Máx. 150 palabras, lenguaje inclusivo y autorización específica para menores.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Rúbrica Interactiva y Distribución del Tiempo -->
+    <section id="rubrica" class="space-y-6">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Evaluación cuantitativa</p>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Rúbrica y Distribución del Tiempo</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="criterioFilter" class="text-xs font-medium text-slate-400">Criterio:</label>
+          <select id="criterioFilter" class="rounded-lg border border-sky-500/30 bg-slate-900 px-3 py-1.5 text-sm text-white focus:border-sky-400 focus:outline-none">
+            <option value="total">Total (máx. 20)</option>
+            <option value="restricciones">Cumple las restricciones (máx. 5)</option>
+            <option value="datos">Adaptada a nuestros datos (máx. 5)</option>
+            <option value="formato">Formato pedido (máx. 5)</option>
+            <option value="cifras">Cifras coherentes (máx. 5)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <!-- Gráfico de barras de Rúbrica -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-semibold text-white">Puntuación de la rúbrica</h3>
+            <span id="rubricaScaleLabel" class="text-xs font-medium text-sky-300">Escala 0–20</span>
+          </div>
+          <div id="rubricaBars" class="space-y-4"></div>
+        </div>
+
+        <!-- Gráfico de distribución del 60s (Gemini) -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-semibold text-white">Distribución del guion de 60 s (Gemini)</h3>
+            <span class="text-xs font-medium text-sky-300">5 bloques narrativos</span>
+          </div>
+          <div id="timelineBars" class="space-y-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Checklist interactivo de grabación y publicación -->
+    <section class="rounded-2xl border border-sky-500/20 bg-slate-900/70 p-6 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Control de calidad</p>
+          <h2 class="mt-1 text-2xl font-bold text-white">Checklist final de grabación y publicación</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="checklistCounter" class="rounded-lg border border-sky-400/30 bg-sky-500/10 px-3 py-1.5 text-xs font-semibold text-sky-300">0 / 10 completados</span>
+          <button id="resetChecklist" type="button" class="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:border-sky-400/50 hover:text-white">
+            Reiniciar
+          </button>
+        </div>
+      </div>
+      <div id="checklistItems" class="grid grid-cols-1 gap-3 md:grid-cols-2"></div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-slate-800/90 bg-slate-950/90">
+    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <div class="space-y-1">
+        <p class="font-medium text-slate-200">IES Enrique Tierno Galván — Jornada de Puertas Abiertas</p>
+        <p class="text-xs">
+          Datos pendientes de procedencia del instituto: nombre del centro, persona de contacto, teléfono/correo y número de asistentes.
+        </p>
+      </div>
+      <div class="text-xs text-sky-300 space-y-1 sm:text-right">
+        <p>Web: <span class="text-slate-200">ies.enriquetiernogalvan.es</span></p>
+        <p>CTA: <span class="text-slate-200">ies.enriquetiernogalvan.es/jornadapuertasabiertas</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Pestañas de comparativa de prompts
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetId = tab.dataset.target;
+        tabs.forEach((t) => {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+          t.classList.toggle('text-slate-300', t !== tab);
+        });
+        panels.forEach((panel) => {
+          panel.classList.toggle('hidden', panel.id !== targetId);
+        });
+      });
+    });
+
+    // Datos de la rúbrica del documento (página 20)
+    const rubricaData = [
+      { label: 'Prompt débil (DeepSeek)', restricciones: 2, datos: 1, formato: 3, cifras: 1, total: 7 },
+      { label: 'Estructurado (DeepSeek)', restricciones: 5, datos: 5, formato: 2, cifras: 5, total: 17 },
+      { label: 'Meta-prompt (DeepSeek)', restricciones: 5, datos: 5, formato: 5, cifras: 5, total: 20 },
+      { label: 'Meta-prompt (Gemini)', restricciones: 4, datos: 5, formato: 5, cifras: 4, total: 18 },
+    ];
+
+    const criterioFilter = document.getElementById('criterioFilter');
+    const rubricaBars = document.getElementById('rubricaBars');
+    const rubricaScaleLabel = document.getElementById('rubricaScaleLabel');
+
+    function renderRubrica() {
+      const key = criterioFilter.value;
+      const maxVal = key === 'total' ? 20 : 5;
+      rubricaScaleLabel.textContent = `Escala 0–${maxVal}`;
+      rubricaBars.innerHTML = rubricaData
+        .map((item) => {
+          const val = item[key];
+          const pct = Math.round((val / maxVal) * 100);
+          const isBest = key === 'total' && val === 20;
+          return `
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-medium text-slate-200">${item.label}</span>
+                <span class="font-semibold ${isBest ? 'text-sky-300' : 'text-sky-400'}">${val} / ${maxVal}</span>
+              </div>
+              <div class="h-3 w-full overflow-hidden rounded-full bg-slate-950 border border-slate-800">
+                <div class="h-full rounded-full transition-all duration-500 ${
+                  isBest
+                    ? 'bg-gradient-to-r from-sky-500 to-cyan-300'
+                    : 'bg-gradient-to-r from-blue-700 to-sky-400'
+                }" style="width: ${pct}%"></div>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+    criterioFilter.addEventListener('change', renderRubrica);
+    renderRubrica();
+
+    // Distribución del tiempo de 60s (Gemini, página 16)
+    const timelineData = [
+      { label: 'Gancho y bienvenida', seconds: 6, pct: 10 },
+      { label: 'Instalaciones', seconds: 14, pct: 23.3 },
+      { label: 'Tecnología, robótica y FP', seconds: 15, pct: 25 },
+      { label: 'Resultados y Bachillerato', seconds: 13, pct: 21.7 },
+      { label: 'Cierre y CTA', seconds: 12, pct: 20 },
+    ];
+    const timelineBars = document.getElementById('timelineBars');
+    timelineBars.innerHTML = timelineData
+      .map((b) => {
+        const widthPct = (b.seconds / 20) * 100;
+        return `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-slate-200">${b.label}</span>
+              <span class="text-xs font-semibold text-sky-300">${b.seconds} s (${b.pct}%)</span>
+            </div>
+            <div class="h-3 w-full overflow-hidden rounded-full bg-slate-950 border border-slate-800">
+              <div class="h-full rounded-full bg-gradient-to-r from-sky-500 to-blue-500" style="width: ${widthPct}%"></div>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+
+    // Checklist interactivo con persistencia en localStorage
+    const checklistItemsData = [
+      'Datos cerrados: IES Enrique Tierno Galván, 4–10 abril, 14:00–17:00 y aforo máx. 50/h.',
+      'CTA y URL confirmados y visibles en pantalla y subtítulos.',
+      'Educación Secundaria (y pilares académicos) mencionada con claridad.',
+      'Dos alumnos en grabación y testimonios voluntarios de profesorado/alumnado.',
+      'Espacios incluidos: aulas, pasillos, patio, biblioteca o talleres.',
+      'Audio sin música con copyright (voz, ambiente o pistas CC0).',
+      'Subtítulos en español revisados y sincronizados.',
+      'Consentimientos firmados y archivados (autorización específica si hay menores).',
+      'Formato verificado: 60 s exactos, 1080p, encuadre seguro para 16:9 / 9:16.',
+      'Datos de procedencia del instituto indicados y enlace revisado antes de publicar.',
+    ];
+
+    const STORAGE_KEY = 'ies_tierno_checklist_v1';
+    const checklistContainer = document.getElementById('checklistItems');
+    const checklistCounter = document.getElementById('checklistCounter');
+    const resetBtn = document.getElementById('resetChecklist');
+
+    function loadChecklistState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        return Array.isArray(saved) ? saved : [];
+      } catch {
+        return [];
+      }
+    }
+
+    let checkedSet = new Set(loadChecklistState());
+
+    function saveAndUpdateCounter() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...checkedSet]));
+      } catch {
+        // Ignorar errores de almacenamiento restringido
+      }
+      checklistCounter.textContent = `${checkedSet.size} / ${checklistItemsData.length} completados`;
+    }
+
+    function renderChecklist() {
+      checklistContainer.innerHTML = checklistItemsData
+        .map((text, idx) => {
+          const checked = checkedSet.has(idx);
+          return `
+            <label class="flex cursor-pointer items-start gap-3 rounded-xl border ${
+              checked ? 'border-sky-400/50 bg-sky-950/30' : 'border-slate-800 bg-slate-950/70'
+            } p-3.5 transition hover:border-sky-500/40">
+              <input type="checkbox" data-idx="${idx}" ${checked ? 'checked' : ''} class="mt-0.5 h-4 w-4 accent-sky-400 rounded" />
+              <span class="text-sm ${checked ? 'text-sky-100 line-through decoration-sky-400/60' : 'text-slate-300'}">${text}</span>
+            </label>
+          `;
+        })
+        .join('');
+      saveAndUpdateCounter();
+    }
+
+    checklistContainer.addEventListener('change', (e) => {
+      if (e.target.matches('input[type="checkbox"]')) {
+        const idx = Number(e.target.dataset.idx);
+        if (e.target.checked) checkedSet.add(idx);
+        else checkedSet.delete(idx);
+        renderChecklist();
+      }
+    });
+
+    resetBtn.addEventListener('click', () => {
+      checkedSet.clear();
+      renderChecklist();
+    });
+
+    renderChecklist();
+  </script>
+</body>
+</html>
